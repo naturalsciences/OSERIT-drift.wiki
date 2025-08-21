@@ -12,7 +12,7 @@ Every particle has a state.It is defined in the type [PartMain](main-code/type/P
 7. Dissolved
 8. Degraded
 
-The state of the particle is used in many processes, but it is not directly an indication if the particle is drifting or not. For that, see [drift_state](main-code/particle-drift_state)
+The state of the particle is used in many processes, but it is not directly an indication if the particle is drifting or not. For that, see [drift_state](particle-drift_state)
 
 ```mermaid
 stateDiagram-v2
