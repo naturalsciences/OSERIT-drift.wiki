@@ -125,6 +125,14 @@ Number of particles for the simulation. It should be equals to the number of par
 ---
 
 ```json
+"iopt_seabed_stop":1
+```
+
+**Boolean field**, if the particle will go to the state "seabed" when in the state "water column" and close to the seabed
+
+---
+
+```json
 "iopt_resurfacing":1
 ```
 
