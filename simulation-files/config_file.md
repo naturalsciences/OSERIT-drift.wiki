@@ -36,6 +36,19 @@ The Stockes drift due to the waves is either given in the waves forcing or calcu
 
 ---
 
+
+```json
+"diffusion_slope_distance":{
+      "value":0.05,
+      "units":"m"
+   }
+```
+
+The Kz is not constant in space, this forces some correction in the scheme that needs the gradient of the Kz. To do so, the Kz is estimated at the distance provided here above and below the particle location (Will not go below the seabed/above the surface).
+
+---
+
+
 ```json
 "iopt_grid_interp":{
       "value":2,
